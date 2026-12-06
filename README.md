@@ -37,11 +37,11 @@ The WDBC dataset contains 569 samples (357 benign, 212 malignant) and 30 numeric
 
 ## Workflow
 
-![KNIME workflow](figures/KNIME_Workflow.png)
+![KNIME workflow](figures/01_KNIME_Workflow.png)
 
 ## Feature split frequency
 
-![Random Forest feature split frequency](figures/RF_Feature_Split_Frequency.png)
+![Random Forest feature split frequency](figures/08_RF_Feature_Split_Frequency.png)
 
 The most frequently selected features across the first three tree levels were `worst_perimeter` (54), `worst_concave_points` (50), `worst_area` (39), `worst_radius` (38), and `worst_texture` (29). Split frequency describes model behavior, not causal effects or formal permutation importance. The `worst_` variables summarize the largest measurements, rather than clinical disease severity.
 
